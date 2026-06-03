@@ -1,0 +1,9 @@
+venv/
+**/venv/
+
+*.csv
+
+*.xls
+*.xlsx
+
+*.envs
